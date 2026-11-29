@@ -1,4 +1,4 @@
-# Weekly Report — 2026-11-28
+# Weekly Report — 2026-11-29
 
 **Videos analyzed:** 238
 **Median completion %:** 0.0%  (target: ≥70%)
@@ -84,7 +84,7 @@
 | `IcdnJQm17jA` | 0 | 0.0% | 0.0 | 0 | 0 |
 | `ItSyCtpy5Gk` | 0 | 0.0% | 0.0 | 0 | 0 |
 | `JMiJt23PA9I` | 0 | 0.0% | 0.0 | 0 | 0 |
-| `Jj_x2jry-78` | 1 | 0.0% | 0.0 | 0 | 0 |
+| `Jj_x2jry-78` | 0 | 0.0% | 0.0 | 0 | 0 |
 | `JlXKC5g-cm0` | 0 | 0.0% | 0.0 | 0 | 0 |
 | `K78U7dbP4Jc` | 0 | 0.0% | 0.0 | 0 | 0 |
 | `KFcJkGKR6mA` | 0 | 0.0% | 0.0 | 0 | 0 |
