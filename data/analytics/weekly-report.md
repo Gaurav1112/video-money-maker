@@ -1,4 +1,4 @@
-# Weekly Report — 2026-12-09
+# Weekly Report — 2026-12-10
 
 **Videos analyzed:** 238
 **Median completion %:** 0.0%  (target: ≥70%)
@@ -72,7 +72,7 @@
 | `FatlERck1nM` | 0 | 0.0% | 0.0 | 0 | 0 |
 | `H4NGxbsGQ2o` | 0 | 0.0% | 0.0 | 0 | 0 |
 | `HEmGXDrV7OU` | 1 | 0.0% | 0.0 | 0 | 0 |
-| `HOfsYdU3JIk` | 1 | 0.0% | 0.0 | 0 | 0 |
+| `HOfsYdU3JIk` | 0 | 0.0% | 0.0 | 0 | 0 |
 | `HSy32b4S6eI` | 0 | 0.0% | 0.0 | 0 | 0 |
 | `HcLsn4JNWeA` | 0 | 0.0% | 0.0 | 0 | 0 |
 | `Hj6g7mABNH0` | 0 | 0.0% | 0.0 | 0 | 0 |
@@ -195,7 +195,7 @@
 | `m9Q7lAUd6Pk` | 0 | 0.0% | 0.0 | 0 | 0 |
 | `mSmIEClPVmI` | 0 | 0.0% | 0.0 | 0 | 0 |
 | `mnFxZgfDlj8` | 0 | 0.0% | 0.0 | 0 | 0 |
-| `mu80C3s_qjg` | 1 | 0.0% | 0.0 | 0 | 0 |
+| `mu80C3s_qjg` | 0 | 0.0% | 0.0 | 0 | 0 |
 | `n2AcPFKNYsg` | 0 | 0.0% | 0.0 | 0 | 0 |
 | `n9OT4CWBOFY` | 0 | 0.0% | 0.0 | 0 | 0 |
 | `nepQ7gXy-wk` | 0 | 0.0% | 0.0 | 0 | 0 |
