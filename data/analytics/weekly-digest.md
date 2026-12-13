@@ -1,18 +1,18 @@
 # Weekly Decision Digest — @GuruSishya-India
 
-_Generated: 2026-12-06T14:15:28.177Z_
+_Generated: 2026-12-13T19:47:22.188Z_
 
 One report. Five sections. One recommended action. Read the bottom line.
 
 ## 1. Monetization delta
 
 - Subscribers: 12 → 12 (0)
-- 90-day views (approx): 984 → 866 (-118)
+- 90-day views (approx): 724 → 678 (-46)
 - 12-month watch hours: 25 → 25 (0)
 
 **YPP Path 1** (1,000 subs + 10M Shorts views/90d):
 - Subscribers: 1.2% — gap 988
-- Shorts views: 0.01% — gap 9,999,134
+- Shorts views: 0.01% — gap 9,999,322
 **YPP Path 2** (1,000 subs + 4,000 watch hours/12mo):
 - Subscribers: 1.2% — gap 988
 - Watch hours: 0.6% — gap 3,975
@@ -35,4 +35,4 @@ _No videos published in the last 7 days._
 
 > **Retention regressed — investigate the last change before shipping anything new.**
 
-_Signals: daysSinceLastChange=193, completionDeltaPp=-22.1, subscriberDeltaPerWeek=0, weeksFlat=0. Advisory only — a human decides._
+_Signals: daysSinceLastChange=201, completionDeltaPp=-22.1, subscriberDeltaPerWeek=0, weeksFlat=0. Advisory only — a human decides._
