@@ -1,4 +1,4 @@
-# Weekly Report — 2026-12-16
+# Weekly Report — 2026-12-17
 
 **Videos analyzed:** 238
 **Median completion %:** 0.0%  (target: ≥70%)
@@ -10,11 +10,10 @@
 | Video | Views | Completion % | AVD (s) | Likes | Comments |
 |---|---|---|---|---|---|
 | `-uoT4hTotJY` | 2 | 97.5% | 21.0 | 0 | 0 |
-| `uNa300hlJyQ` | 6 | 82.9% | 19.0 | 0 | 0 |
 | `lQlKPOc85WM` | 1 | 74.8% | 15.0 | 0 | 0 |
-| `I7D3M0Tzb4U` | 1 | 52.5% | 12.0 | 0 | 0 |
+| `uNa300hlJyQ` | 7 | 72.5% | 17.0 | 0 | 0 |
 | `iTzM_c9SqKE` | 1 | 46.7% | 79.0 | 0 | 0 |
-| `mnTaBTu5f4A` | 2 | 19.9% | 4.0 | 0 | 0 |
+| `mnTaBTu5f4A` | 1 | 19.9% | 4.0 | 0 | 0 |
 | `gjWW-L5JHpQ` | 2 | 5.4% | 9.0 | 0 | 0 |
 | `88fCPLdFs0k` | 2 | 4.0% | 5.0 | 0 | 0 |
 | `0g0-1SCJ4Yk` | 0 | 0.0% | 0.0 | 0 | 0 |
@@ -77,7 +76,8 @@
 | `Hj6g7mABNH0` | 0 | 0.0% | 0.0 | 0 | 0 |
 | `HwZdboc1aGU` | 0 | 0.0% | 0.0 | 0 | 0 |
 | `I1M_v0Kg5MQ` | 0 | 0.0% | 0.0 | 0 | 0 |
-| `I2NOXjMoAZk` | 1 | 0.0% | 0.0 | 0 | 0 |
+| `I2NOXjMoAZk` | 0 | 0.0% | 0.0 | 0 | 0 |
+| `I7D3M0Tzb4U` | 0 | 0.0% | 0.0 | 0 | 0 |
 | `IJ9nxeKyjAU` | 1 | 0.0% | 0.0 | 0 | 0 |
 | `IMn-mk8EkcQ` | 0 | 0.0% | 0.0 | 0 | 0 |
 | `IcdnJQm17jA` | 0 | 0.0% | 0.0 | 0 | 0 |
