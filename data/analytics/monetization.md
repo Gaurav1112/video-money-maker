@@ -1,22 +1,22 @@
 # YPP Monetization Tracker — @GuruSishya-India
 
-_Generated: 2026-12-19T10:15:34.693Z_
+_Generated: 2026-12-20T10:19:28.749Z_
 
 ## Current standing
 
 | Metric | Value |
 |---|---|
 | Subscribers | 12 |
-| 90-day Shorts views (approx) | 644 |
+| 90-day Shorts views (approx) | 642 |
 | 12-month watch hours | 25 |
-| Inventory cross-check (lifetime views, videos ≤3min) | 13,232 |
+| Inventory cross-check (lifetime views, videos ≤3min) | 13,235 |
 
 > **Approximation caveat:** The YouTube Analytics API does not cleanly separate Shorts views from long-form views. The "90-day Shorts views" figure above is the channel-level 90-day `views` total and therefore an upper bound. The inventory cross-check sums lifetime views of videos ≤3min as a lower-bound sanity check.
 
 ## YPP Path 1 — 1,000 subs + 10,000,000 Shorts views / 90 days
 
 - Subscribers: `░░░░░░░░░░░░░░░░░░░░` 1.2% — gap 988
-- Shorts views: `░░░░░░░░░░░░░░░░░░░░` 0.0% — gap 9,999,356
+- Shorts views: `░░░░░░░░░░░░░░░░░░░░` 0.0% — gap 9,999,358
 
 ## YPP Path 2 — 1,000 subs + 4,000 watch hours / 12 months
 
