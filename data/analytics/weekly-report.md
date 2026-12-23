@@ -1,4 +1,4 @@
-# Weekly Report — 2026-12-22
+# Weekly Report — 2026-12-23
 
 **Videos analyzed:** 238
 **Median completion %:** 0.0%  (target: ≥70%)
@@ -141,7 +141,7 @@
 | `ZgJD9Y3Dp4s` | 0 | 0.0% | 0.0 | 0 | 0 |
 | `ZivDzk156SU` | 0 | 0.0% | 0.0 | 0 | 0 |
 | `_S-9hhjTsVI` | 0 | 0.0% | 0.0 | 0 | 0 |
-| `_bPynAJkogs` | 1 | 0.0% | 0.0 | 0 | 0 |
+| `_bPynAJkogs` | 0 | 0.0% | 0.0 | 0 | 0 |
 | `_q7Iynn8mE0` | 0 | 0.0% | 0.0 | 0 | 0 |
 | `aByD7C8yzAg` | 0 | 0.0% | 0.0 | 0 | 0 |
 | `aDPROoam-g8` | 0 | 0.0% | 0.0 | 0 | 0 |
