@@ -1,4 +1,4 @@
-# Weekly Report — 2026-12-24
+# Weekly Report — 2026-12-25
 
 **Videos analyzed:** 238
 **Median completion %:** 0.0%  (target: ≥70%)
@@ -10,7 +10,6 @@
 | Video | Views | Completion % | AVD (s) | Likes | Comments |
 |---|---|---|---|---|---|
 | `-uoT4hTotJY` | 2 | 97.5% | 21.0 | 0 | 0 |
-| `lQlKPOc85WM` | 1 | 74.8% | 15.0 | 0 | 0 |
 | `uNa300hlJyQ` | 7 | 72.5% | 17.0 | 0 | 0 |
 | `Lr6uCgYgboU` | 1 | 51.8% | 12.0 | 0 | 0 |
 | `iTzM_c9SqKE` | 1 | 46.7% | 79.0 | 0 | 0 |
@@ -191,6 +190,7 @@
 | `l-ZBHfU46XM` | 0 | 0.0% | 0.0 | 0 | 0 |
 | `l2jNKQDdiSY` | 0 | 0.0% | 0.0 | 0 | 0 |
 | `lJznx5zsIGs` | 0 | 0.0% | 0.0 | 0 | 0 |
+| `lQlKPOc85WM` | 0 | 0.0% | 0.0 | 0 | 0 |
 | `lfpoVVXfWzQ` | 0 | 0.0% | 0.0 | 0 | 0 |
 | `m9Q7lAUd6Pk` | 0 | 0.0% | 0.0 | 0 | 0 |
 | `mSmIEClPVmI` | 0 | 0.0% | 0.0 | 0 | 0 |
@@ -213,7 +213,7 @@
 | `qNfA43_ika0` | 0 | 0.0% | 0.0 | 0 | 0 |
 | `qOCaObr_ZRg` | 0 | 0.0% | 0.0 | 0 | 0 |
 | `r4wkYxBWyA0` | 0 | 0.0% | 0.0 | 0 | 0 |
-| `rF3EsLhHewQ` | 1 | 0.0% | 0.0 | 0 | 0 |
+| `rF3EsLhHewQ` | 0 | 0.0% | 0.0 | 0 | 0 |
 | `rR9NEaC2nCU` | 0 | 0.0% | 0.0 | 0 | 0 |
 | `rfOrncb5nts` | 2 | 0.0% | 0.0 | 0 | 0 |
 | `rgigqg68eMA` | 0 | 0.0% | 0.0 | 0 | 0 |
