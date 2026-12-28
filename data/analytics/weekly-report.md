@@ -1,4 +1,4 @@
-# Weekly Report — 2026-12-27
+# Weekly Report — 2026-12-28
 
 **Videos analyzed:** 238
 **Median completion %:** 0.0%  (target: ≥70%)
