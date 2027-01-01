@@ -1,13 +1,13 @@
 # YPP Monetization Tracker — @GuruSishya-India
 
-_Generated: 2026-12-31T12:37:43.147Z_
+_Generated: 2027-01-01T13:04:12.022Z_
 
 ## Current standing
 
 | Metric | Value |
 |---|---|
 | Subscribers | 12 |
-| 90-day Shorts views (approx) | 572 |
+| 90-day Shorts views (approx) | 415 |
 | 12-month watch hours | 25 |
 | Inventory cross-check (lifetime views, videos ≤3min) | 13,248 |
 
@@ -16,7 +16,7 @@ _Generated: 2026-12-31T12:37:43.147Z_
 ## YPP Path 1 — 1,000 subs + 10,000,000 Shorts views / 90 days
 
 - Subscribers: `░░░░░░░░░░░░░░░░░░░░` 1.2% — gap 988
-- Shorts views: `░░░░░░░░░░░░░░░░░░░░` 0.0% — gap 9,999,428
+- Shorts views: `░░░░░░░░░░░░░░░░░░░░` 0.0% — gap 9,999,585
 
 ## YPP Path 2 — 1,000 subs + 4,000 watch hours / 12 months
 
