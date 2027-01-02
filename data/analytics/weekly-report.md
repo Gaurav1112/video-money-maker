@@ -1,4 +1,4 @@
-# Weekly Report — 2027-01-01
+# Weekly Report — 2027-01-02
 
 **Videos analyzed:** 238
 **Median completion %:** 0.0%  (target: ≥70%)
@@ -23,7 +23,7 @@
 | `0ufETPpeeRA` | 0 | 0.0% | 0.0 | 0 | 0 |
 | `1gCRslwAQhI` | 0 | 0.0% | 0.0 | 0 | 0 |
 | `1ka4RiVkCJQ` | 0 | 0.0% | 0.0 | 0 | 0 |
-| `1mJAXHC0ogk` | 1 | 0.0% | 0.0 | 0 | 0 |
+| `1mJAXHC0ogk` | 4 | 0.0% | 0.0 | 0 | 0 |
 | `21zRj5r6EzM` | 2 | 0.0% | 0.0 | 0 | 0 |
 | `24hrAVEnLUI` | 0 | 0.0% | 0.0 | 0 | 0 |
 | `35i1D9ab6AE` | 1 | 0.0% | 0.0 | 0 | 0 |
@@ -47,7 +47,7 @@
 | `6jJHXravvvY` | 0 | 0.0% | 0.0 | 0 | 0 |
 | `8fanwTfAxgU` | 0 | 0.0% | 0.0 | 0 | 0 |
 | `9C2w5Xa0n3g` | 0 | 0.0% | 0.0 | 0 | 0 |
-| `9IbK5a9qJ1I` | 2 | 0.0% | 0.0 | 0 | 0 |
+| `9IbK5a9qJ1I` | 0 | 0.0% | 0.0 | 0 | 0 |
 | `9PnlcIqlysU` | 0 | 0.0% | 0.0 | 0 | 0 |
 | `9XmLtMKh9iY` | 0 | 0.0% | 0.0 | 0 | 0 |
 | `9aazjc7r_68` | 0 | 0.0% | 0.0 | 0 | 0 |
